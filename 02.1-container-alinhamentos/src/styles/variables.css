@@ -1,0 +1,29 @@
+/* Importação da fonte Montserrat do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Definição das variáveis de cores e gradientes */
+:root {
+    --header-dark: #fcee72;
+    --header-base: hsl(0, 42%, 30%);
+    --header-light: #843f3f;
+
+    --text-dark: black;
+    --text-light: white;
+
+    --cafe-accent1:  #d5aa66;
+    --cafe-accent2: #977641;
+
+    --cafe-bg: darkcyan;
+    --cha-bg: rgb(140, 111, 39);
+    --sucos-bg: rgb(219, 107, 47);
+    --drinks-bg: rgb(238, 223, 83);
+    --vinhos-bg: rgb(219, 42, 42);
+    --destilados-bg:rgb(33, 88, 6);
+    
+    --header-gradient: linear-gradient(to right, var(--header-base), var(--header-dark));
+
+    --container-gradient: linear-gradient(to right, var(--header-light), var(--header-dark));
+
+    --cafe-gradient: linear-gradient(to left, var(--cafe-accent1), var(--cafe-accent2));
+
+}
